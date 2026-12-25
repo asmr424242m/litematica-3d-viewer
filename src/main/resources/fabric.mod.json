@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "litematica3d",
+	"version": "${version}",
+	"name": "Litematica 3D Viewer",
+	"description": "In-game 3D schematic preview menu addon for Litematica.",
+	"authors": [
+		"Litematica3D"
+	],
+	"license": "MIT",
+	"icon": "assets/litematica3d/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.litematica3d.Litematica3DClient"
+		]
+	},
+	"mixins": [
+		"litematica3d.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"malilib": "*",
+		"litematica": "*"
+	}
+}
